@@ -1,0 +1,81 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display-ar: 'Amiri', Georgia, serif;
+    --font-body-ar: 'IBM Plex Sans Arabic', system-ui, sans-serif;
+    --font-display-lat: 'Cormorant Garamond', Georgia, serif;
+    --font-body-lat: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'IBM Plex Mono', monospace;
+  }
+
+  html,
+  body {
+    font-family: var(--font-body-ar), var(--font-body-lat);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+    max-width: 100%;
+  }
+
+  html[dir="ltr"],
+  html[dir="ltr"] body {
+    font-family: var(--font-body-lat), var(--font-body-ar);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display-ar), var(--font-display-lat);
+}
+
+html[dir="ltr"] .font-display {
+  font-family: var(--font-display-lat), var(--font-display-ar);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle Islamic eight-point geometric lattice backdrop */
+.bg-islamic-lattice {
+  background-image: url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23063B4F' stroke-opacity='0.045' stroke-width='1'%3E%3Cpath d='M32 4 L39 25 L60 32 L39 39 L32 60 L25 39 L4 32 L25 25 Z'/%3E%3Crect x='16' y='16' width='32' height='32'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.dark .bg-islamic-lattice {
+  background-image: url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23F0C674' stroke-opacity='0.045' stroke-width='1'%3E%3Cpath d='M32 4 L39 25 L60 32 L39 39 L32 60 L25 39 L4 32 L25 25 Z'/%3E%3Crect x='16' y='16' width='32' height='32'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Compositor-only equalizer bars animation */
+@keyframes eq-pulse {
+  0%, 100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.eq-bar {
+  transform-origin: bottom;
+  animation: eq-pulse 0.85s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.eq-bar-2 {
+  animation-delay: 0.2s;
+}
+
+.eq-bar-3 {
+  animation-delay: 0.42s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .eq-bar {
+    animation: none;
+    transform: scaleY(0.7);
+  }
+}

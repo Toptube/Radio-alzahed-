@@ -1,0 +1,2466 @@
+[
+  {
+    "id": "mp3q-1",
+    "mp3qId": 1,
+    "url": "https://backup.qurango.net/radio/ibrahim_alakdar",
+    "names": {
+      "ar": "إبراهيم الأخضر",
+      "en": "Radio Ibrahim Al-Akdar",
+      "fr": "Ibrahime Al Akhdar",
+      "de": "Ibrahim Al-Akdar",
+      "es": "Ibrahim Al-Akdar",
+      "tr": "Ibrahim Al-Akdar",
+      "id": "Ibrahim al akhdhar"
+    }
+  },
+  {
+    "id": "mp3q-2",
+    "mp3qId": 2,
+    "url": "https://backup.qurango.net/radio/shaik_abu_bakr_al_shatri",
+    "names": {
+      "ar": "شيخ أبو بكر الشاطري",
+      "en": "Radio Shaik Abu Bakr Al Shatri",
+      "fr": "Shaik Aboubaker Al-Chateri",
+      "de": "Shaik Abu Bakr Al Shatri",
+      "es": "Shaik Abu Bakr Al Shatri",
+      "tr": "Shaik Abu Bakr Al Shatri",
+      "id": "Shaik abu bakr asy syathiriy"
+    }
+  },
+  {
+    "id": "mp3q-3",
+    "mp3qId": 3,
+    "url": "https://backup.qurango.net/radio/ahmad_alajmy",
+    "names": {
+      "ar": "أحمد العجمي",
+      "en": "Radio Ahmad Al-Ajmy",
+      "fr": "Ahmed El-Ajami",
+      "de": "Ahmad Al-Ajmy",
+      "es": "Ahmad Al-Ajmy",
+      "tr": "Ahmad Al-Ajmy",
+      "id": "Ahmad bin 'ali al 'ajmi"
+    }
+  },
+  {
+    "id": "mp3q-4",
+    "mp3qId": 4,
+    "url": "https://backup.qurango.net/radio/ahmad_alhawashi",
+    "names": {
+      "ar": "أحمد الحواشي",
+      "en": "Radio Ahmad Al-Hawashi",
+      "fr": "Ahmed El-hawachi",
+      "de": "Ahmad Al-Hawashi",
+      "es": "Ahmad Al-Hawashi",
+      "tr": "Ahmad Al-Hawashi",
+      "id": "Ahmad al hawasyi"
+    }
+  },
+  {
+    "id": "mp3q-5",
+    "mp3qId": 5,
+    "url": "https://backup.qurango.net/radio/ahmad_saber",
+    "names": {
+      "ar": "أحمد صابر",
+      "en": "Radio Ahmad Saber",
+      "fr": "Ahmed Saber",
+      "de": "Ahmad Saber",
+      "es": "Ahmad Saber",
+      "tr": "Ahmad Saber",
+      "id": "Ahmad shabir"
+    }
+  },
+  {
+    "id": "mp3q-6",
+    "mp3qId": 6,
+    "url": "https://backup.qurango.net/radio/ahmad_nauina",
+    "names": {
+      "ar": "أحمد نعينع",
+      "en": "Radio Ahmad Nauina",
+      "fr": "Ahmad Nauina",
+      "de": "Ahmad Nauina",
+      "es": "Ahmad Nauina",
+      "tr": "Ahmad Nauina",
+      "id": "Ahmad nu'aini'"
+    }
+  },
+  {
+    "id": "mp3q-7",
+    "mp3qId": 7,
+    "url": "https://backup.qurango.net/radio/akram_alalaqmi",
+    "names": {
+      "ar": "أكرم العلاقمي",
+      "en": "Radio Akram Alalaqmi",
+      "fr": "Akram Alalaqmi",
+      "de": "Akram Alalaqmi",
+      "es": "Akram Alalaqmi",
+      "tr": "Akram Alalaqmi",
+      "id": "Akram al 'alaaqmiy"
+    }
+  },
+  {
+    "id": "mp3q-8",
+    "mp3qId": 8,
+    "url": "https://backup.qurango.net/radio/idrees_abkr",
+    "names": {
+      "ar": "إدريس أبكر",
+      "en": "Radio Idrees Abkr",
+      "fr": "Idrees Abkr",
+      "de": "Idrees Abkr",
+      "es": "Idrees Abkr",
+      "tr": "Idrees Abkr",
+      "id": "Idris abkar"
+    }
+  },
+  {
+    "id": "mp3q-9",
+    "mp3qId": 9,
+    "url": "https://backup.qurango.net/radio/alzain_mohammad_ahmad",
+    "names": {
+      "ar": "الزين محمد أحمد",
+      "en": "Radio Alzain Mohammad Ahmad",
+      "fr": "Alzain Mohammad Ahmad",
+      "de": "Alzain Mohammad Ahmad",
+      "es": "Alzain Mohammad Ahmad",
+      "tr": "Alzain Mohammad Ahmad",
+      "id": "Az zain muhammda ahmad"
+    }
+  },
+  {
+    "id": "mp3q-10",
+    "mp3qId": 10,
+    "url": "https://backup.qurango.net/radio/alqaria_yassen",
+    "names": {
+      "ar": "القارئ ياسين",
+      "en": "Radio Al-Qaria Yassen",
+      "fr": "Al-Qaria Yassen",
+      "de": "Al-Qaria Yassen",
+      "es": "Al-Qaria Yassen",
+      "tr": "Al-Qaria Yassen",
+      "id": "Al qari' yaasin"
+    }
+  },
+  {
+    "id": "mp3q-11",
+    "mp3qId": 11,
+    "url": "https://backup.qurango.net/radio/aloyoon_alkoshi",
+    "names": {
+      "ar": "العيون الكوشي",
+      "en": "Radio Aloyoon Al-Koshi",
+      "fr": "Aloyoun Al Kouchi",
+      "de": "Aloyoon Al-Koshi",
+      "es": "Aloyoon Al-Koshi",
+      "tr": "Aloyoon Al-Koshi",
+      "id": "Al 'uyun al kuwsyiy"
+    }
+  },
+  {
+    "id": "mp3q-12",
+    "mp3qId": 12,
+    "url": "https://backup.qurango.net/radio/tawfeeq_assayegh",
+    "names": {
+      "ar": "توفيق الصايغ",
+      "en": "Radio Tawfeeq As-Sayegh",
+      "fr": "Taoufiq El Saegh",
+      "de": "Tawfeeq As-Sayegh",
+      "es": "Tawfeeq As-Sayegh",
+      "tr": "Tawfeeq As-Sayegh",
+      "id": "Taufiq ash shaigh"
+    }
+  },
+  {
+    "id": "mp3q-13",
+    "mp3qId": 13,
+    "url": "https://backup.qurango.net/radio/jamal_shaker_abdullah",
+    "names": {
+      "ar": "جمال شاكر عبدالله",
+      "en": "Radio Jamal Shaker Abdullah",
+      "fr": "Jamal Shaker Abdullah",
+      "de": "Jamal Shaker Abdullah",
+      "es": "Jamal Shaker Abdullah",
+      "tr": "Jamal Shaker Abdullah",
+      "id": "Jamaal syakir abdullah"
+    }
+  },
+  {
+    "id": "mp3q-14",
+    "mp3qId": 14,
+    "url": "https://backup.qurango.net/radio/khaled_alqahtani",
+    "names": {
+      "ar": "خالد القحطاني",
+      "en": "Radio Khaled Al-Qahtani",
+      "fr": "Khaled Al Kahtani",
+      "de": "Khaled Al-Qahtani",
+      "es": "Khaled Al-Qahtani",
+      "tr": "Khaled Al-Qahtani",
+      "id": "Khalid al qahthaniy"
+    }
+  },
+  {
+    "id": "mp3q-15",
+    "mp3qId": 15,
+    "url": "https://backup.qurango.net/radio/khalid_abdulkafi",
+    "names": {
+      "ar": "خالد عبدالكافي",
+      "en": "Radio Khalid Abdulkafi",
+      "fr": "Khaled Abdelkafi",
+      "de": "Khalid Abdulkafi",
+      "es": "Khalid Abdulkafi",
+      "tr": "Khalid Abdulkafi",
+      "id": "Khalid abdul kaafiy"
+    }
+  },
+  {
+    "id": "mp3q-16",
+    "mp3qId": 16,
+    "url": "https://backup.qurango.net/radio/khalifa_altunaiji",
+    "names": {
+      "ar": "خليفة الطنيجي",
+      "en": "Radio Khalifa Altunaiji",
+      "fr": "Khalifa Altunaiji",
+      "de": "Khalifa Altunaiji",
+      "es": "Khalifa Altunaiji",
+      "tr": "Khalifa Altunaiji",
+      "id": "Khalifah ath thaniyjiy"
+    }
+  },
+  {
+    "id": "mp3q-17",
+    "mp3qId": 17,
+    "url": "https://backup.qurango.net/radio/saad_alghamdi",
+    "names": {
+      "ar": "سعد الغامدي",
+      "en": "Radio Saad Al-Ghamdi",
+      "fr": "Saad El Ghamidi",
+      "de": "Saad Al-Ghamdi",
+      "es": "Saad Al-Ghamdi",
+      "tr": "Saad Al-Ghamdi",
+      "id": "Sa'ad al ghamidiy"
+    }
+  },
+  {
+    "id": "mp3q-18",
+    "mp3qId": 18,
+    "url": "https://backup.qurango.net/radio/saud_alshuraim",
+    "names": {
+      "ar": "سعود الشريم",
+      "en": "Radio Saud Al-Shuraim",
+      "fr": "Saoud Al Cherim",
+      "de": "Saud Al-Shuraim",
+      "es": "Saud Al-Shuraim",
+      "tr": "Saud Al-Shuraim",
+      "id": "Saud as shuraim"
+    }
+  },
+  {
+    "id": "mp3q-19",
+    "mp3qId": 19,
+    "url": "https://backup.qurango.net/radio/sahl_yassin",
+    "names": {
+      "ar": "سهل ياسين",
+      "en": "Radio Sahl Yassin",
+      "fr": "Sahl Yassine",
+      "de": "Sahl Yassin",
+      "es": "Sahl Yassin",
+      "tr": "Sahl Yassin",
+      "id": "Sahl yaasin"
+    }
+  },
+  {
+    "id": "mp3q-20",
+    "mp3qId": 20,
+    "url": "https://backup.qurango.net/radio/zaki_daghistani",
+    "names": {
+      "ar": "زكي داغستاني",
+      "en": "Radio Zaki Daghistani",
+      "fr": "Zaki Daghistani",
+      "de": "Zaki Daghistani",
+      "es": "Zaki Daghistani",
+      "tr": "Zaki Daghistani",
+      "id": "Zakiy daghistaniy"
+    }
+  },
+  {
+    "id": "mp3q-21",
+    "mp3qId": 21,
+    "url": "https://backup.qurango.net/radio/sayeed_ramadan",
+    "names": {
+      "ar": "سيد رمضان",
+      "en": "Radio Sayeed Ramadan",
+      "fr": "Sayeed Ramadan",
+      "de": "Sayeed Ramadan",
+      "es": "Sayeed Ramadan",
+      "tr": "Sayeed Ramadan",
+      "id": "Sayyid ramadhan"
+    }
+  },
+  {
+    "id": "mp3q-22",
+    "mp3qId": 22,
+    "url": "https://backup.qurango.net/radio/shirazad_taher",
+    "names": {
+      "ar": "شيرزاد عبدالرحمن طاهر",
+      "en": "Radio Shirazad Taher",
+      "fr": "Shirazade Taher",
+      "de": "Shirazad Taher",
+      "es": "Shirazad Taher",
+      "tr": "Shirazad Taher",
+      "id": "Syirzaad abdul rahman thahir"
+    }
+  },
+  {
+    "id": "mp3q-23",
+    "mp3qId": 23,
+    "url": "https://backup.qurango.net/radio/saber_abdulhakm",
+    "names": {
+      "ar": "صابر عبدالحكم",
+      "en": "Radio Saber Abdulhakm",
+      "fr": "Saber Abdulhakm",
+      "de": "Saber Abdulhakm",
+      "es": "Saber Abdulhakm",
+      "tr": "Saber Abdulhakm",
+      "id": "Shabir abdul hakam"
+    }
+  },
+  {
+    "id": "mp3q-24",
+    "mp3qId": 24,
+    "url": "https://backup.qurango.net/radio/salah_albudair",
+    "names": {
+      "ar": "صلاح البدير",
+      "en": "Radio Salah Albudair",
+      "fr": "Salah Al Bedair",
+      "de": "Salah Albudair",
+      "es": "Salah Albudair",
+      "tr": "Salah Albudair",
+      "id": "Shalah al budair"
+    }
+  },
+  {
+    "id": "mp3q-25",
+    "mp3qId": 25,
+    "url": "https://backup.qurango.net/radio/salah_alhashim",
+    "names": {
+      "ar": "صلاح الهاشم",
+      "en": "Radio Salah Alhashim",
+      "fr": "Salah Al-Hachem",
+      "de": "Salah Alhashim",
+      "es": "Salah Alhashim",
+      "tr": "Salah Alhashim",
+      "id": "Shalah al hasyim"
+    }
+  },
+  {
+    "id": "mp3q-26",
+    "mp3qId": 26,
+    "url": "https://backup.qurango.net/radio/slaah_bukhatir",
+    "names": {
+      "ar": "صلاح بو خاطر",
+      "en": "Radio Slaah Bukhatir",
+      "fr": "Salah Boukhater",
+      "de": "Slaah Bukhatir",
+      "es": "Slaah Bukhatir",
+      "tr": "Slaah Bukhatir",
+      "id": "Shalah bukhatir"
+    }
+  },
+  {
+    "id": "mp3q-27",
+    "mp3qId": 27,
+    "url": "https://backup.qurango.net/radio/adel_ryyan",
+    "names": {
+      "ar": "عادل ريان",
+      "en": "Radio Adel Ryyan",
+      "fr": "Adel Ryyan",
+      "de": "Adel Ryyan",
+      "es": "Adel Ryyan",
+      "tr": "Adel Ryyan",
+      "id": "Adil rayyan"
+    }
+  },
+  {
+    "id": "mp3q-28",
+    "mp3qId": 28,
+    "url": "https://backup.qurango.net/radio/abdelbari_altoubayti",
+    "names": {
+      "ar": "عبدالبارئ الثبيتي",
+      "en": "Radio Abdelbari Al-Thoubayti",
+      "fr": "Radio Abdelbari Al-Thoubayti",
+      "de": "Abd al-Bari Al-Thubaiti",
+      "es": "Abdelbari Al-Toubayti",
+      "tr": "Abdelbari Al-Toubayti",
+      "id": "Abdulbaari atstsubaitiy"
+    }
+  },
+  {
+    "id": "mp3q-29",
+    "mp3qId": 29,
+    "url": "https://backup.qurango.net/radio/abdulbari_mohammad",
+    "names": {
+      "ar": "عبدالبارئ محمد",
+      "en": "Radio Abdulbari Mohammad",
+      "fr": "Radio Abdelbari Mohammad",
+      "de": "Abd al-Bari Mohammed",
+      "es": "Abdulbari Mohammad",
+      "tr": "Abdulbari Mohammad",
+      "id": "Abdulbariy muhammad"
+    }
+  },
+  {
+    "id": "mp3q-30",
+    "mp3qId": 30,
+    "url": "https://backup.qurango.net/radio/abdulbasit_abdulsamad_mojawwad",
+    "names": {
+      "ar": "عبدالباسط عبدالصمد",
+      "en": "Radio Abdulbasit Abdulsamad",
+      "fr": "Radio Abdelbassit Abdelsamad",
+      "de": "Abdulbasit Abdulsamad",
+      "es": "Abdulbasit Abdulsamad",
+      "tr": "Abdulbasit Abdulsamad",
+      "id": "Abdul basith abdul shamad"
+    }
+  },
+  {
+    "id": "mp3q-31",
+    "mp3qId": 31,
+    "url": "https://backup.qurango.net/radio/abdulbasit_abdulsamad_warsh",
+    "names": {
+      "ar": "عبدالباسط عبدالصمد",
+      "en": "Radio Abdulbasit Abdulsamad",
+      "fr": "Radio Abdelbassit Abdelsamad",
+      "de": "Abdulbasit Abdulsamad",
+      "es": "Abdulbasit Abdulsamad",
+      "tr": "Abdulbasit Abdulsamad",
+      "id": "Abdul basith abdul shamad"
+    }
+  },
+  {
+    "id": "mp3q-32",
+    "mp3qId": 32,
+    "url": "https://backup.qurango.net/radio/abdulbasit_abdulsamad",
+    "names": {
+      "ar": "عبدالباسط عبدالصمد",
+      "en": "Radio Abdulbasit Abdulsamad",
+      "fr": "Radio Abdelbassit Abdelsamad",
+      "de": "Abdulbasit Abdulsamad",
+      "es": "Abdulbasit Abdulsamad",
+      "tr": "Abdulbasit Abdulsamad",
+      "id": "Abdul basith abdul shamad"
+    }
+  },
+  {
+    "id": "mp3q-33",
+    "mp3qId": 33,
+    "url": "https://backup.qurango.net/radio/abdulrahman_alsudaes",
+    "names": {
+      "ar": "عبدالرحمن السديس",
+      "en": "Radio Abdulrahman Alsudaes",
+      "fr": "Abderrahmane Soudais",
+      "de": "Abdulrahman Alsudaes",
+      "es": "Abdulrahman Alsudaes",
+      "tr": "Abdulrahman Alsudaes",
+      "id": "Abdul rahman as sudais"
+    }
+  },
+  {
+    "id": "mp3q-34",
+    "mp3qId": 34,
+    "url": "https://backup.qurango.net/radio/abdul_aziz_alahmad",
+    "names": {
+      "ar": "عبدالعزيز الأحمد",
+      "en": "Radio Abdul Aziz Al-Ahmad",
+      "fr": "Radio Abdelaziz Al-Ahmad",
+      "de": "Abdul Aziz Al-Ahmad",
+      "es": "Abdul Aziz Al-Ahmad",
+      "tr": "Abdul Aziz Al-Ahmad",
+      "id": "Abdulaziz alahmad"
+    }
+  },
+  {
+    "id": "mp3q-35",
+    "mp3qId": 35,
+    "url": "https://backup.qurango.net/radio/abdullah_almattrod",
+    "names": {
+      "ar": "عبدالله المطرود",
+      "en": "Radio Abdullah Al-Mattrod",
+      "fr": "Abdellah Al-Matroud",
+      "de": "Abdullah Al-Mattrod",
+      "es": "Abdullah Al-Mattrod",
+      "tr": "Abdullah Al-Mattrod",
+      "id": "Abdullah al mathrud"
+    }
+  },
+  {
+    "id": "mp3q-36",
+    "mp3qId": 36,
+    "url": "https://backup.qurango.net/radio/abdullah_basfer",
+    "names": {
+      "ar": "عبدالله بصفر",
+      "en": "Radio Abdullah Basfer",
+      "fr": "Abdellah Basfer",
+      "de": "Abdullah Basfer",
+      "es": "Abdullah Basfer",
+      "tr": "Abdullah Basfer",
+      "id": "Abdullah bashfar"
+    }
+  },
+  {
+    "id": "mp3q-37",
+    "mp3qId": 37,
+    "url": "https://backup.qurango.net/radio/abdullah_khayyat",
+    "names": {
+      "ar": "عبدالله خياط",
+      "en": "Radio Abdullah Khayyat",
+      "fr": "Abdellah khayatt",
+      "de": "Abdullah Khayyat",
+      "es": "Abdullah Khayyat",
+      "tr": "Abdullah Khayyat",
+      "id": "Abdllah khayyath"
+    }
+  },
+  {
+    "id": "mp3q-38",
+    "mp3qId": 38,
+    "url": "https://backup.qurango.net/radio/abdullah_aljohany",
+    "names": {
+      "ar": "عبدالله عواد الجهني",
+      "en": "Radio Abdullah Al-Johany",
+      "fr": "Abdellah Al-Johany",
+      "de": "Abdullah Al-Johany",
+      "es": "Abdullah Al-Johany",
+      "tr": "Abdullah Al-Johany",
+      "id": "Abdullah 'awwad al juhaniy"
+    }
+  },
+  {
+    "id": "mp3q-39",
+    "mp3qId": 39,
+    "url": "https://backup.qurango.net/radio/abdulrasheed_soufi_khalaf",
+    "names": {
+      "ar": "عبدالرشيد صوفي",
+      "en": "Radio Abdulrasheed Soufi",
+      "fr": "Abderrashed Sofy",
+      "de": "Abdulrasheed Soufi",
+      "es": "Abdulrasheed Soufi",
+      "tr": "Abdulrasheed Soufi",
+      "id": "Abdul rasyid shufiy"
+    }
+  },
+  {
+    "id": "mp3q-40",
+    "mp3qId": 40,
+    "url": "https://backup.qurango.net/radio/abdulrasheed_soufi_assosi",
+    "names": {
+      "ar": "عبدالرشيد صوفي",
+      "en": "Radio Abdulrasheed Soufi",
+      "fr": "Abderrashed Sofy",
+      "de": "Abdulrasheed Soufi",
+      "es": "Abdulrasheed Soufi",
+      "tr": "Abdulrasheed Soufi",
+      "id": "Abdul rasyid shufiy"
+    }
+  },
+  {
+    "id": "mp3q-41",
+    "mp3qId": 41,
+    "url": "https://backup.qurango.net/radio/abdulmohsin_alharthy",
+    "names": {
+      "ar": "عبدالمحسن الحارثي",
+      "en": "Radio Abdulmohsin Al-Harthy",
+      "fr": "Abdelmohsen Al-Harty",
+      "de": "Abdulmohsin Al-Harthy",
+      "es": "Abdulmohsin Al-Harthy",
+      "tr": "Abdulmohsin Al-Harthy",
+      "id": "Abdul muhsin al haritsiy"
+    }
+  },
+  {
+    "id": "mp3q-42",
+    "mp3qId": 42,
+    "url": "https://backup.qurango.net/radio/abdulmohsen_alqasim",
+    "names": {
+      "ar": "عبدالمحسن القاسم",
+      "en": "Radio Abdulmohsen Al-Qasim",
+      "fr": "Abdulmohsen Al-Qasim",
+      "de": "Abdulmohsen Al-Qasim",
+      "es": "Abdulmohsen Al-Qasim",
+      "tr": "Abdulmohsen Al-Qasim",
+      "id": "Abdul muhsin al qasim"
+    }
+  },
+  {
+    "id": "mp3q-43",
+    "mp3qId": 43,
+    "url": "https://backup.qurango.net/radio/abdulmohsin_alobaikan",
+    "names": {
+      "ar": "عبدالمحسن العبيكان",
+      "en": "Radio Abdulmohsin Al-Obaikan",
+      "fr": "Abdulmohsin Al-Obaikan",
+      "de": "Abdulmohsin Al-Obaikan",
+      "es": "Abdulmohsin Al-Obaikan",
+      "tr": "Abdulmohsin Al-Obaikan",
+      "id": "Abdul muhsin al 'ubaikan"
+    }
+  },
+  {
+    "id": "mp3q-44",
+    "mp3qId": 44,
+    "url": "https://backup.qurango.net/radio/abdulhadi_kanakeri",
+    "names": {
+      "ar": "عبدالهادي أحمد كناكري",
+      "en": "Radio Abdulhadi Kanakeri",
+      "fr": "Radio Abdelhadi Kanakeri",
+      "de": "Abdulhadi Kanakeri",
+      "es": "Abdulhadi Kanakeri",
+      "tr": "Abdulhadi Kanakeri",
+      "id": "Abdul hadiy ahmad kanakiriy"
+    }
+  },
+  {
+    "id": "mp3q-45",
+    "mp3qId": 45,
+    "url": "https://backup.qurango.net/radio/abdulwadood_haneef",
+    "names": {
+      "ar": "عبدالودود حنيف",
+      "en": "Radio Abdulwadood Haneef",
+      "fr": "Abdelwadoud Hanife",
+      "de": "Abdulwadood Haneef",
+      "es": "Abdulwadood Haneef",
+      "tr": "Abdulwadood Haneef",
+      "id": "Abdul wadud hanif"
+    }
+  },
+  {
+    "id": "mp3q-46",
+    "mp3qId": 46,
+    "url": "https://backup.qurango.net/radio/ali_alhuthaifi",
+    "names": {
+      "ar": "علي بن عبدالرحمن الحذيفي",
+      "en": "Radio Ali Alhuthaifi",
+      "fr": "Ali Al-Houdayfi",
+      "de": "Ali Alhuthaifi",
+      "es": "Ali Alhuthaifi",
+      "tr": "Ali Alhuthaifi",
+      "id": "Ali ibn abdul rahman al hudzaifiy"
+    }
+  },
+  {
+    "id": "mp3q-47",
+    "mp3qId": 47,
+    "url": "https://backup.qurango.net/radio/ali_alhuthaifi_qalon",
+    "names": {
+      "ar": "علي الحذيفي",
+      "en": "Radio Ali Alhuthaifi",
+      "fr": "Ali Al-Houdayfi",
+      "de": "Ali Alhuthaifi",
+      "es": "Ali Alhuthaifi",
+      "tr": "Ali Alhuthaifi",
+      "id": "Ali al hudzaifiy"
+    }
+  },
+  {
+    "id": "mp3q-48",
+    "mp3qId": 48,
+    "url": "https://backup.qurango.net/radio/ali_jaber",
+    "names": {
+      "ar": "علي جابر",
+      "en": "Radio Ali Jaber",
+      "fr": "Ali Jabber",
+      "de": "Ali Jaber",
+      "es": "Ali Jaber",
+      "tr": "Ali Jaber",
+      "id": "Ali jabir"
+    }
+  },
+  {
+    "id": "mp3q-49",
+    "mp3qId": 49,
+    "url": "https://backup.qurango.net/radio/ali_hajjaj_alsouasi",
+    "names": {
+      "ar": "علي حجاج السويسي",
+      "en": "Radio Ali Hajjaj Alsouasi",
+      "fr": "Ali Hajjaj Alsouasi",
+      "de": "Ali Hajjaj Alsouasi",
+      "es": "Ali Hajjaj Alsouasi",
+      "tr": "Ali Hajjaj Alsouasi",
+      "id": "Ali hajjaj as suwaisiy"
+    }
+  },
+  {
+    "id": "mp3q-50",
+    "mp3qId": 50,
+    "url": "https://backup.qurango.net/radio/emad_hafez",
+    "names": {
+      "ar": "عماد زهير حافظ",
+      "en": "Radio Emad Hafez",
+      "fr": "Imad Zouhaire Hafed",
+      "de": "Emad Hafez",
+      "es": "Emad Hafez",
+      "tr": "Emad Hafez",
+      "id": "Imad zuhair hafizh"
+    }
+  },
+  {
+    "id": "mp3q-51",
+    "mp3qId": 51,
+    "url": "https://backup.qurango.net/radio/omar_alqazabri",
+    "names": {
+      "ar": "عمر القزابري",
+      "en": "Radio Omar Al-Qazabri",
+      "fr": "Omar Al Kazabri",
+      "de": "Omar Al-Qazabri",
+      "es": "Omar Al-Qazabri",
+      "tr": "Omar Al-Qazabri",
+      "id": "Umar al qazzabiriy"
+    }
+  },
+  {
+    "id": "mp3q-52",
+    "mp3qId": 52,
+    "url": "https://backup.qurango.net/radio/fares_abbad",
+    "names": {
+      "ar": "فارس عباد",
+      "en": "Radio Fares Abbad",
+      "fr": "Faress Abbad",
+      "de": "Fares Abbad",
+      "es": "Fares Abbad",
+      "tr": "Fares Abbad",
+      "id": "Faris abbad"
+    }
+  },
+  {
+    "id": "mp3q-53",
+    "mp3qId": 53,
+    "url": "https://backup.qurango.net/radio/nasser_alqatami",
+    "names": {
+      "ar": "ناصر القطامي",
+      "en": "Radio Nasser Alqatami",
+      "fr": "Naser Al Qattami",
+      "de": "Nasser Alqatami",
+      "es": "Nasser Alqatami",
+      "tr": "Nasser Alqatami",
+      "id": "Nashir al qahthaniy"
+    }
+  },
+  {
+    "id": "mp3q-54",
+    "mp3qId": 54,
+    "url": "https://backup.qurango.net/radio/nabil_al_rifay",
+    "names": {
+      "ar": "نبيل الرفاعي",
+      "en": "Radio Nabil Al Rifay",
+      "fr": "Nabil Al Rifay",
+      "de": "Nabil Al Rifay",
+      "es": "Nabil Al Rifay",
+      "tr": "Nabil Al Rifay",
+      "id": "Nabil al rifa'iy"
+    }
+  },
+  {
+    "id": "mp3q-55",
+    "mp3qId": 55,
+    "url": "https://backup.qurango.net/radio/neamah_alhassan",
+    "names": {
+      "ar": "نعمة الحسان",
+      "en": "Radio Neamah Al-Hassan",
+      "fr": "Neamah Al-Hassan",
+      "de": "Neamah Al-Hassan",
+      "es": "Neamah Al-Hassan",
+      "tr": "Neamah Al-Hassan",
+      "id": "Na'mah al hassan"
+    }
+  },
+  {
+    "id": "mp3q-56",
+    "mp3qId": 56,
+    "url": "https://backup.qurango.net/radio/hani_arrifai",
+    "names": {
+      "ar": "هاني الرفاعي",
+      "en": "Radio Hani Arrifai",
+      "fr": "Hani Arrefay",
+      "de": "Hani Arrifai",
+      "es": "Hani Arrifai",
+      "tr": "Hani Arrifai",
+      "id": "Haniy al rifa'iy"
+    }
+  },
+  {
+    "id": "mp3q-57",
+    "mp3qId": 57,
+    "url": "https://backup.qurango.net/radio/waleed_alnaehi",
+    "names": {
+      "ar": "وليد النائحي",
+      "en": "Radio Waleed Alnaehi",
+      "fr": "Waleed Alnaehi",
+      "de": "Waleed Alnaehi",
+      "es": "Waleed Alnaehi",
+      "tr": "Waleed Alnaehi",
+      "id": "Walid an naihiy"
+    }
+  },
+  {
+    "id": "mp3q-58",
+    "mp3qId": 58,
+    "url": "https://backup.qurango.net/radio/yasser_aldosari",
+    "names": {
+      "ar": "ياسر الدوسري",
+      "en": "Radio Yasser Al-Dosari",
+      "fr": "Yasser Al Doussari",
+      "de": "Yasser Al-Dosari",
+      "es": "Yasser Al-Dosari",
+      "tr": "Yasser Al-Dosari",
+      "id": "Yasir ad duwaisiry"
+    }
+  },
+  {
+    "id": "mp3q-59",
+    "mp3qId": 59,
+    "url": "https://backup.qurango.net/radio/yasser_alqurashi",
+    "names": {
+      "ar": "ياسر القرشي",
+      "en": "Radio Yasser Al-Qurashi",
+      "fr": "Yasser Al-Qurashi",
+      "de": "Yasser Al-Qurashi",
+      "es": "Yasser Al-Qurashi",
+      "tr": "Yasser Al-Qurashi",
+      "id": "Yasir al qurasyiy"
+    }
+  },
+  {
+    "id": "mp3q-60",
+    "mp3qId": 60,
+    "url": "https://backup.qurango.net/radio/yasser_almazroyee",
+    "names": {
+      "ar": "ياسر المزروعي",
+      "en": "Radio Yasser Al-Mazroyee",
+      "fr": "Yasser Al-Mazroyee",
+      "de": "Yasser Al-Mazroyee",
+      "es": "Yasser Al-Mazroyee",
+      "tr": "Yasser Al-Mazroyee",
+      "id": "Yasir al mazru'iy"
+    }
+  },
+  {
+    "id": "mp3q-61",
+    "mp3qId": 61,
+    "url": "https://backup.qurango.net/radio/yahya_hawwa",
+    "names": {
+      "ar": "يحيى حوا",
+      "en": "Radio Yahya Hawwa",
+      "fr": "Yahya Hawwa",
+      "de": "Yahya Hawwa",
+      "es": "Yahya Hawwa",
+      "tr": "Yahya Hawwa",
+      "id": "Yahya hawaa"
+    }
+  },
+  {
+    "id": "mp3q-62",
+    "mp3qId": 62,
+    "url": "https://backup.qurango.net/radio/yousef_alshoaey",
+    "names": {
+      "ar": "يوسف الشويعي",
+      "en": "Radio Yousef Alshoaey",
+      "fr": "Yousef Alshoaey",
+      "de": "Yousef Alshoaey",
+      "es": "Yousef Alshoaey",
+      "tr": "Yousef Alshoaey",
+      "id": "Yusuf asy syuwai;iy"
+    }
+  },
+  {
+    "id": "mp3q-63",
+    "mp3qId": 63,
+    "url": "https://backup.qurango.net/radio/maher",
+    "names": {
+      "ar": "ماهر المعيقلي",
+      "en": "Radio Maher Al Meaqli",
+      "fr": "Maher Al Meaqli",
+      "de": "Maher Al Meaqli",
+      "es": "Maher Al Meaqli",
+      "tr": "Maher Al Meaqli",
+      "id": "Mahir al mu'aiqiliy"
+    }
+  },
+  {
+    "id": "mp3q-64",
+    "mp3qId": 64,
+    "url": "https://backup.qurango.net/radio/mohammad_altablaway",
+    "names": {
+      "ar": "محمد الطبلاوي",
+      "en": "Radio Mohammad Al-Tablaway",
+      "fr": "Mohamed Tablaoui",
+      "de": "Mohammad Al-Tablaway",
+      "es": "Mohammad Al-Tablaway",
+      "tr": "Mohammad Al-Tablaway",
+      "id": "Muhammad ath thabalawiy"
+    }
+  },
+  {
+    "id": "mp3q-65",
+    "mp3qId": 65,
+    "url": "https://backup.qurango.net/radio/mohammed_allohaidan",
+    "names": {
+      "ar": "محمد اللحيدان",
+      "en": "Radio Mohammed Al-Lohaidan",
+      "fr": "Mohamed El Louhaydan",
+      "de": "Mohammed Al-Lohaidan",
+      "es": "Mohammed Al-Lohaidan",
+      "tr": "Mohammed Al-Lohaidan",
+      "id": "Muhammad al luhaidaan"
+    }
+  },
+  {
+    "id": "mp3q-66",
+    "mp3qId": 66,
+    "url": "https://backup.qurango.net/radio/mohammed_ayyub",
+    "names": {
+      "ar": "محمد أيوب",
+      "en": "Radio Mohammed Ayyub",
+      "fr": "Mohamed Ayoub",
+      "de": "Mohammed Ayyub",
+      "es": "Mohammed Ayyub",
+      "tr": "Mohammed Ayyub",
+      "id": "Muhammad ayyub"
+    }
+  },
+  {
+    "id": "mp3q-67",
+    "mp3qId": 67,
+    "url": "https://backup.qurango.net/radio/mohammad_saleh_alim_shah",
+    "names": {
+      "ar": "محمد صالح عالم شاه",
+      "en": "Radio Mohammad Saleh Alim Shah",
+      "fr": "Mohammad Saleh Alim Shah",
+      "de": "Mohammad Saleh Alim Shah",
+      "es": "Mohammad Saleh Alim Shah",
+      "tr": "Mohammad Saleh Alim Shah",
+      "id": "Muhammad shalih 'alim syah"
+    }
+  },
+  {
+    "id": "mp3q-68",
+    "mp3qId": 68,
+    "url": "https://backup.qurango.net/radio/mohammed_jibreel",
+    "names": {
+      "ar": "محمد جبريل",
+      "en": "Radio Mohammed Jibreel",
+      "fr": "Mohamed Jibreel",
+      "de": "Mohammed Jibreel",
+      "es": "Mohammed Jibreel",
+      "tr": "Mohammed Jibreel",
+      "id": "Muhammad jibril"
+    }
+  },
+  {
+    "id": "mp3q-69",
+    "mp3qId": 69,
+    "url": "https://backup.qurango.net/radio/mohammed_siddiq_alminshawi",
+    "names": {
+      "ar": "محمد صديق المنشاوي",
+      "en": "Radio Mohammed Siddiq Al-Minshawi",
+      "fr": "Mohamed Seddik El Manchaoui",
+      "de": "Mohammed Siddiq Al-Minshawi",
+      "es": "Mohammed Siddiq Al-Minshawi",
+      "tr": "Mohammed Siddiq Al-Minshawi",
+      "id": "Muhammad shiddiq al minsyawiy"
+    }
+  },
+  {
+    "id": "mp3q-70",
+    "mp3qId": 70,
+    "url": "https://backup.qurango.net/radio/mohammed_siddiq_alminshawi_mojawwad",
+    "names": {
+      "ar": "محمد صديق المنشاوي",
+      "en": "Radio Mohammed Siddiq Al-Minshawi",
+      "fr": "Mohamed Seddik El Manchaoui",
+      "de": "Mohammed Siddiq Al-Minshawi",
+      "es": "Mohammed Siddiq Al-Minshawi",
+      "tr": "Mohammed Siddiq Al-Minshawi",
+      "id": "Muhammad shiddiq al minsyawiy"
+    }
+  },
+  {
+    "id": "mp3q-71",
+    "mp3qId": 71,
+    "url": "https://backup.qurango.net/radio/mohammad_abdullkarem",
+    "names": {
+      "ar": "محمد عبدالكريم",
+      "en": "Radio Mohammad Abdullkarem",
+      "fr": "Mohamed Abdelkarime",
+      "de": "Mohammad Abdullkarem",
+      "es": "Mohammad Abdullkarem",
+      "tr": "Mohammad Abdullkarem",
+      "id": "Muhammad abdul karim"
+    }
+  },
+  {
+    "id": "mp3q-72",
+    "mp3qId": 72,
+    "url": "https://backup.qurango.net/radio/mohammad_alabdullah_albizi",
+    "names": {
+      "ar": "محمد عبدالحكيم سعيد العبدالله",
+      "en": "Radio Mohammad Al-Abdullah",
+      "fr": "Mohammad Al-Abdullah",
+      "de": "Mohammad Al-Abdullah",
+      "es": "Mohammad Al-Abdullah",
+      "tr": "Mohammad Al-Abdullah",
+      "id": "Muhammad abdul hakim sa'id al abdallah"
+    }
+  },
+  {
+    "id": "mp3q-73",
+    "mp3qId": 73,
+    "url": "https://backup.qurango.net/radio/mohammad_alabdullah_aldorai",
+    "names": {
+      "ar": "محمد عبدالحكيم سعيد العبدالله",
+      "en": "Radio Mohammad Al-Abdullah",
+      "fr": "Mohammad Al-Abdullah",
+      "de": "Mohammad Al-Abdullah",
+      "es": "Mohammad Al-Abdullah",
+      "tr": "Mohammad Al-Abdullah",
+      "id": "Muhammad abdul hakim sa'id al abdallah"
+    }
+  },
+  {
+    "id": "mp3q-74",
+    "mp3qId": 74,
+    "url": "https://backup.qurango.net/radio/mahmoud_khalil_alhussary",
+    "names": {
+      "ar": "محمود خليل الحصري",
+      "en": "Radio Mahmoud Khalil Al-Hussary",
+      "fr": "Mahmoud Khalil Al-Hussary",
+      "de": "Mahmoud Khalil Al-Hussary",
+      "es": "Mahmoud Khalil Al-Hussary",
+      "tr": "Mahmoud Khalil Al-Hussary",
+      "id": "Mahmud khalil al hushariy"
+    }
+  },
+  {
+    "id": "mp3q-75",
+    "mp3qId": 75,
+    "url": "https://backup.qurango.net/radio/mahmoud_khalil_alhussary_mojawwad",
+    "names": {
+      "ar": "محمود خليل الحصري",
+      "en": "Radio Mahmoud Khalil Al-Hussary",
+      "fr": "Mahmoud Khalil Al-Hussary",
+      "de": "Mahmoud Khalil Al-Hussary",
+      "es": "Mahmoud Khalil Al-Hussary",
+      "tr": "Mahmoud Khalil Al-Hussary",
+      "id": "Mahmud khalil al hushariy"
+    }
+  },
+  {
+    "id": "mp3q-76",
+    "mp3qId": 76,
+    "url": "https://backup.qurango.net/radio/mahmoud_khalil_alhussary_warsh",
+    "names": {
+      "ar": "محمود خليل الحصري",
+      "en": "Radio Mahmoud Khalil Al-Hussary",
+      "fr": "Mahmoud Khalil Al-Hussary",
+      "de": "Mahmoud Khalil Al-Hussary",
+      "es": "Mahmoud Khalil Al-Hussary",
+      "tr": "Mahmoud Khalil Al-Hussary",
+      "id": "Mahmud khalil al hushariy"
+    }
+  },
+  {
+    "id": "mp3q-77",
+    "mp3qId": 77,
+    "url": "https://backup.qurango.net/radio/mahmoud_ali__albanna",
+    "names": {
+      "ar": "محمود علي البنا",
+      "en": "Radio Mahmoud Ali Albanna",
+      "fr": "Mahmoud Ali Albanna",
+      "de": "Mahmoud Ali Albanna",
+      "es": "Mahmoud Ali Albanna",
+      "tr": "Mahmoud Ali Albanna",
+      "id": "Mahmud 'ali al banna"
+    }
+  },
+  {
+    "id": "mp3q-78",
+    "mp3qId": 78,
+    "url": "https://backup.qurango.net/radio/mahmoud_ali__albanna_mojawwad",
+    "names": {
+      "ar": "محمود علي البنا",
+      "en": "Radio Mahmoud Ali Albanna",
+      "fr": "Mahmoud Ali Albanna",
+      "de": "Mahmoud Ali Albanna",
+      "es": "Mahmoud Ali Albanna",
+      "tr": "Mahmoud Ali Albanna",
+      "id": "Mahmud 'ali al banna"
+    }
+  },
+  {
+    "id": "mp3q-79",
+    "mp3qId": 79,
+    "url": "https://backup.qurango.net/radio/mishary_alafasi",
+    "names": {
+      "ar": "مشاري العفاسي",
+      "en": "Radio Mishary Alafasi",
+      "fr": "Mishary Al Afasi",
+      "de": "Mishary Alafasi",
+      "es": "Mishary Alafasi",
+      "tr": "Mishary Alafasi",
+      "id": "Musyari al afasiy"
+    }
+  },
+  {
+    "id": "mp3q-80",
+    "mp3qId": 80,
+    "url": "https://backup.qurango.net/radio/mustafa_ismail",
+    "names": {
+      "ar": "مصطفى إسماعيل",
+      "en": "Radio Mustafa Ismail",
+      "fr": "Mustafa Ismail",
+      "de": "Mustafa Ismail",
+      "es": "Mustafa Ismail",
+      "tr": "Mustafa Ismail",
+      "id": "Mushtafa ismail"
+    }
+  },
+  {
+    "id": "mp3q-81",
+    "mp3qId": 81,
+    "url": "https://backup.qurango.net/radio/mustafa_allahoni",
+    "names": {
+      "ar": "مصطفى اللاهوني",
+      "en": "Radio Mustafa Al-Lahoni",
+      "fr": "Mustafa Al Lahoni",
+      "de": "Mustafa Al-Lahoni",
+      "es": "Mustafa Al-Lahoni",
+      "tr": "Mustafa Al-Lahoni",
+      "id": "Mushtafa al lahuniy"
+    }
+  },
+  {
+    "id": "mp3q-82",
+    "mp3qId": 82,
+    "url": "https://backup.qurango.net/radio/mustafa_raad_alazawy",
+    "names": {
+      "ar": "مصطفى رعد العزاوي",
+      "en": "Radio Mustafa raad Alazawy",
+      "fr": "Mustafa raad Alazawy",
+      "de": "Mustafa raad Alazawy",
+      "es": "Mustafa raad Alazawy",
+      "tr": "Mustafa raad Alazawy",
+      "id": "Mushtafa ra'd al 'azzawiy"
+    }
+  },
+  {
+    "id": "mp3q-83",
+    "mp3qId": 83,
+    "url": "https://backup.qurango.net/radio/muftah_alsaltany_aldori_an_abi_amr",
+    "names": {
+      "ar": "مفتاح السلطني",
+      "en": "Radio Muftah Alsaltany",
+      "fr": "Muftah Alsaltany",
+      "de": "Muftah Alsaltany",
+      "es": "Muftah Alsaltany",
+      "tr": "Muftah Alsaltany",
+      "id": "Miftah as sulthaniy"
+    }
+  },
+  {
+    "id": "mp3q-84",
+    "mp3qId": 84,
+    "url": "https://backup.qurango.net/radio/maher_shakhashero",
+    "names": {
+      "ar": "ماهر شخاشيرو",
+      "en": "Radio Maher Shakhashero",
+      "fr": "Maher Shakhashero",
+      "de": "Maher Shakhashero",
+      "es": "Maher Shakhashero",
+      "tr": "Maher Shakhashero",
+      "id": "Mahir syakhasyiru"
+    }
+  },
+  {
+    "id": "mp3q-85",
+    "mp3qId": 85,
+    "url": "https://backup.qurango.net/radio/mahmood_alsheimy",
+    "names": {
+      "ar": "محمود الشيمي",
+      "en": "Radio Mahmood AlSheimy",
+      "fr": "Mahmood AlSheimy",
+      "de": "Mahmood AlSheimy",
+      "es": "Mahmood AlSheimy",
+      "tr": "Mahmood AlSheimy",
+      "id": "Mahmud asy syaimiy"
+    }
+  },
+  {
+    "id": "mp3q-86",
+    "mp3qId": 86,
+    "url": "https://backup.qurango.net/radio/khalid_almohana",
+    "names": {
+      "ar": "خالد المهنا",
+      "en": "Radio Khalid Almohana",
+      "fr": "Khalid Almohana",
+      "de": "Khalid Almohana",
+      "es": "Khalid Almohana",
+      "tr": "Khalid Almohana",
+      "id": "Khalid al muhanna"
+    }
+  },
+  {
+    "id": "mp3q-87",
+    "mp3qId": 87,
+    "url": "https://backup.qurango.net/radio/adel_alkhalbany",
+    "names": {
+      "ar": "عادل الكلباني",
+      "en": "Radio Adel Al-Khalbany",
+      "fr": "Adel Al-Khalbany",
+      "de": "Adel Al-Khalbany",
+      "es": "Adel Al-Khalbany",
+      "tr": "Adel Al-Khalbany",
+      "id": "Adil al kilbaniy"
+    }
+  },
+  {
+    "id": "mp3q-88",
+    "mp3qId": 88,
+    "url": "https://backup.qurango.net/radio/mousa_bilal",
+    "names": {
+      "ar": "موسى بلال",
+      "en": "Radio Mousa Bilal",
+      "fr": "Mousa Bilal",
+      "de": "Mousa Bilal",
+      "es": "Mousa Bilal",
+      "tr": "Mousa Bilal",
+      "id": "Musa bilaal"
+    }
+  },
+  {
+    "id": "mp3q-89",
+    "mp3qId": 89,
+    "url": "https://backup.qurango.net/radio/hatem_fareed_alwaer",
+    "names": {
+      "ar": "حاتم فريد الواعر",
+      "en": "Radio Hatem Fareed Alwaer",
+      "fr": "Hatem Fareed Alwaer",
+      "de": "Hatem Fareed Alwaer",
+      "es": "Hatem Fareed Alwaer",
+      "tr": "Hatem Fareed Alwaer",
+      "id": "Hatim farid al wa'ar"
+    }
+  },
+  {
+    "id": "mp3q-90",
+    "mp3qId": 90,
+    "url": "https://backup.qurango.net/radio/mahmood_al_rifai",
+    "names": {
+      "ar": "محمود الرفاعي",
+      "en": "Radio Mahmood Al rifai",
+      "fr": "Mahmood Al rifai",
+      "de": "Mahmood Al rifai",
+      "es": "Mahmood Al rifai",
+      "tr": "Mahmood Al rifai",
+      "id": "Mahmud al rifa'iy"
+    }
+  },
+  {
+    "id": "mp3q-91",
+    "mp3qId": 91,
+    "url": "https://backup.qurango.net/radio/ibrahim_aldosari",
+    "names": {
+      "ar": "ابراهيم الدوسري",
+      "en": "Radio Ibrahim Aldosari",
+      "fr": "Ibrahim Aldosari",
+      "de": "Ibrahim Aldosari",
+      "es": "Ibrahim Aldosari",
+      "tr": "Ibrahim Aldosari",
+      "id": "Ibrahim ad dauwsariy"
+    }
+  },
+  {
+    "id": "mp3q-92",
+    "mp3qId": 92,
+    "url": "https://backup.qurango.net/radio/muftah_alsaltany_aldorai",
+    "names": {
+      "ar": "مفتاح السلطني",
+      "en": "Radio Muftah Alsaltany",
+      "fr": "Muftah Alsaltany",
+      "de": "Muftah Alsaltany",
+      "es": "Muftah Alsaltany",
+      "tr": "Muftah Alsaltany",
+      "id": "Miftah as sulthaniy"
+    }
+  },
+  {
+    "id": "mp3q-93",
+    "mp3qId": 93,
+    "url": "https://backup.qurango.net/radio/jamaan_alosaimi",
+    "names": {
+      "ar": "جمعان العصيمي",
+      "en": "Radio Jamaan Alosaimi",
+      "fr": "Jamaan Alosaimi",
+      "de": "Jamaan Alosaimi",
+      "es": "Jamaan Alosaimi",
+      "tr": "Jamaan Alosaimi",
+      "id": "Jam'an al 'ushaimiy"
+    }
+  },
+  {
+    "id": "mp3q-94",
+    "mp3qId": 94,
+    "url": "https://backup.qurango.net/radio/muftah_alsaltany",
+    "names": {
+      "ar": "مفتاح السلطني",
+      "en": "Radio Muftah Alsaltany",
+      "fr": "Muftah Alsaltany",
+      "de": "Muftah Alsaltany",
+      "es": "Muftah Alsaltany",
+      "tr": "Muftah Alsaltany",
+      "id": "Miftah as sulthaniy"
+    }
+  },
+  {
+    "id": "mp3q-95",
+    "mp3qId": 95,
+    "url": "https://backup.qurango.net/radio/yousef_bin_noah_ahmad",
+    "names": {
+      "ar": "يوسف بن نوح أحمد",
+      "en": "Radio Yousef Bin Noah Ahmad",
+      "fr": "Yousef Bin Noah Ahmad",
+      "de": "Yousef Bin Noah Ahmad",
+      "es": "Yousef Bin Noah Ahmad",
+      "tr": "Yousef Bin Noah Ahmad",
+      "id": "Yusuf bin nuh ahmad"
+    }
+  },
+  {
+    "id": "mp3q-96",
+    "mp3qId": 96,
+    "url": "https://backup.qurango.net/radio/muftah_alsaltany_ibn_thakwan_an_ibn_amr",
+    "names": {
+      "ar": "مفتاح السلطني",
+      "en": "Radio Muftah Alsaltany",
+      "fr": "Muftah Alsaltany",
+      "de": "Muftah Alsaltany",
+      "es": "Muftah Alsaltany",
+      "tr": "Muftah Alsaltany",
+      "id": "Miftah as sulthaniy"
+    }
+  },
+  {
+    "id": "mp3q-97",
+    "mp3qId": 97,
+    "url": "https://backup.qurango.net/radio/moeedh_alharthi",
+    "names": {
+      "ar": "معيض الحارثي",
+      "en": "Radio Moeedh Alharthi",
+      "fr": "Moeedh Alharthi",
+      "de": "Moeedh Alharthi",
+      "es": "Moeedh Alharthi",
+      "tr": "Moeedh Alharthi",
+      "id": "Mu'idh al haaritsiy"
+    }
+  },
+  {
+    "id": "mp3q-98",
+    "mp3qId": 98,
+    "url": "https://backup.qurango.net/radio/mohammad_rashad_alshareef",
+    "names": {
+      "ar": "محمد رشاد الشريف",
+      "en": "Radio Mohammad Rashad Alshareef",
+      "fr": "Mohammad Rashad Alshareef",
+      "de": "Mohammad Rashad Alshareef",
+      "es": "Mohammad Rashad Alshareef",
+      "tr": "Mohammad Rashad Alshareef",
+      "id": "Muhammad rasyad asy syarif"
+    }
+  },
+  {
+    "id": "mp3q-99",
+    "mp3qId": 99,
+    "url": "https://backup.qurango.net/radio/ahmad_khader_altarabulsi",
+    "names": {
+      "ar": "أحمد خضر الطرابلسي",
+      "en": "Radio Ahmad Khader Al-Tarabulsi",
+      "fr": "Ahmad Khader Al-Tarabulsi",
+      "de": "Ahmad Khader Al-Tarabulsi",
+      "es": "Ahmad Khader Al-Tarabulsi",
+      "tr": "Ahmad Khader Al-Tarabulsi",
+      "id": "Ahmad khidir ath tharablisiy"
+    }
+  },
+  {
+    "id": "mp3q-100",
+    "mp3qId": 100,
+    "url": "https://backup.qurango.net/radio/ahmed_altrabulsi",
+    "names": {
+      "ar": "أحمد الطرابلسي",
+      "en": "Radio Ahmed Al-trabulsi",
+      "fr": "Ahmed Al-trabulsi",
+      "de": "Ahmed Al-trabulsi",
+      "es": "Ahmed Al-trabulsi",
+      "tr": "Ahmed Al-trabulsi",
+      "id": "Ahmad ath tharablisiy"
+    }
+  },
+  {
+    "id": "mp3q-101",
+    "mp3qId": 101,
+    "url": "https://backup.qurango.net/radio/abdullah_alkandari",
+    "names": {
+      "ar": "عبدالله الكندري",
+      "en": "Radio Abdullah Al-Kandari",
+      "fr": "Abdullah Kandari",
+      "de": "Abdullah Kandari",
+      "es": "Abdullah Kandari",
+      "tr": "Abdullah Kandari",
+      "id": "Abdullah al kandariy"
+    }
+  },
+  {
+    "id": "mp3q-102",
+    "mp3qId": 102,
+    "url": "https://backup.qurango.net/radio/ahmed_amer",
+    "names": {
+      "ar": "أحمد عامر",
+      "en": "Radio Ahmed Amer",
+      "fr": "Ahmed Amer",
+      "de": "Ahmed Amer",
+      "es": "Ahmed Amer",
+      "tr": "Ahmed Amer",
+      "id": "Ahmad 'amir"
+    }
+  },
+  {
+    "id": "mp3q-103",
+    "mp3qId": 103,
+    "url": "https://backup.qurango.net/radio/mohammed_osman_khan",
+    "names": {
+      "ar": "محمد عثمان خان",
+      "en": "Radio Mohammed Osman Khan",
+      "fr": "Mohammed Osman Khan",
+      "de": "Mohammed Osman Khan",
+      "es": "Mohammed Osman Khan",
+      "tr": "Mohammed Osman Khan",
+      "id": "Muhammad utsman khana"
+    }
+  },
+  {
+    "id": "mp3q-104",
+    "mp3qId": 104,
+    "url": "https://backup.qurango.net/radio/addokali_mohammad_alalim",
+    "names": {
+      "ar": "الدوكالي محمد العالم",
+      "en": "Radio Addokali Mohammad Alalim",
+      "fr": "Addokali Mohammad Alalim",
+      "de": "Addokali Mohammad Alalim",
+      "es": "Addokali Mohammad Alalim",
+      "tr": "Addokali Mohammad Alalim",
+      "id": "Ad dukaliy muhammad al 'alam"
+    }
+  },
+  {
+    "id": "mp3q-105",
+    "mp3qId": 105,
+    "url": "https://backup.qurango.net/radio/mohammad_abdullkarem_alasbahani",
+    "names": {
+      "ar": "محمد عبدالكريم",
+      "en": "Radio Mohammad Abdullkarem",
+      "fr": "Mohammad Abdullkarem",
+      "de": "Mohammad Abdullkarem",
+      "es": "Mohammad Abdullkarem",
+      "tr": "Mohammad Abdullkarem",
+      "id": "Muhammad abdul karim"
+    }
+  },
+  {
+    "id": "mp3q-106",
+    "mp3qId": 106,
+    "url": "https://backup.qurango.net/radio/alfateh_alzubair",
+    "names": {
+      "ar": "الفاتح محمد الزبير",
+      "en": "Radio Alfateh Alzubair",
+      "fr": "Alfateh Alzubair",
+      "de": "Alfateh Alzubair",
+      "es": "Alfateh Alzubair",
+      "tr": "Alfateh Alzubair",
+      "id": "Al fatih muhammad az zubair"
+    }
+  },
+  {
+    "id": "mp3q-107",
+    "mp3qId": 107,
+    "url": "https://backup.qurango.net/radio/tareq_abdulgani_daawob",
+    "names": {
+      "ar": "طارق عبدالغني دعوب",
+      "en": "Radio Tareq Abdulgani daawob",
+      "fr": "Tareq Abdulgani daawob",
+      "de": "Tareq Abdulgani daawob",
+      "es": "Tareq Abdulgani daawob",
+      "tr": "Tareq Abdulgani daawob",
+      "id": "Thariq abdul ghaniy da'ub"
+    }
+  },
+  {
+    "id": "mp3q-108",
+    "mp3qId": 108,
+    "url": "https://backup.qurango.net/radio/mix",
+    "names": {
+      "ar": "العامة - متنوعة لمختلف القراء",
+      "en": "-Main Radio",
+      "fr": "-Radio principale",
+      "de": "-Hauptradio",
+      "es": "-Radio Principal",
+      "tr": "-Genel radio",
+      "id": "Radio utama"
+    }
+  },
+  {
+    "id": "mp3q-109",
+    "mp3qId": 109,
+    "url": "https://backup.qurango.net/radio/salma",
+    "names": {
+      "ar": "تلاوات خاشعة",
+      "en": "-Beautiful Recitations",
+      "fr": "-Récitations apaisantes",
+      "de": "-Schöne Rezitation",
+      "es": "-Bellas Recitaciones",
+      "tr": "-Huzurlu okuma",
+      "id": "Tilawah indah"
+    }
+  },
+  {
+    "id": "mp3q-110",
+    "mp3qId": 110,
+    "url": "https://backup.qurango.net/radio/eid",
+    "names": {
+      "ar": "تكبيرات العيد",
+      "en": "Eid Takbeer",
+      "fr": "Takbirs de l'Aïd",
+      "de": "Eid-Takbirs",
+      "es": "Takbirs de la Fiesta",
+      "tr": "Bayram Tekbirleri",
+      "id": "Takbirat Al-Eid"
+    }
+  },
+  {
+    "id": "mp3q-111",
+    "mp3qId": 111,
+    "url": "https://backup.qurango.net/radio/abdulrahman_almajed",
+    "names": {
+      "ar": "عبدالرحمن الماجد",
+      "en": "Radio Abdulrahman Al-Majed",
+      "fr": "Abdulrahman Al-Majed",
+      "de": "Abdulrahman Al-Majed",
+      "es": "Abdulrahman Al-Majed",
+      "tr": "Abdulrahman Al-Majed",
+      "id": "Abdulrahman Al-Majed"
+    }
+  },
+  {
+    "id": "mp3q-113",
+    "mp3qId": 113,
+    "url": "https://backup.qurango.net/radio/fatwa",
+    "names": {
+      "ar": "الفتاوى العامة",
+      "en": "General Fatwa Radio",
+      "fr": "Radio des fatwas générales",
+      "de": "Öffentliches Fatwa-Radio",
+      "es": "Radio de Fatwas Generales",
+      "tr": "Genel Fetvalar Radyosu",
+      "id": "Radio Fatwa Umum"
+    }
+  },
+  {
+    "id": "mp3q-114",
+    "mp3qId": 114,
+    "url": "https://backup.qurango.net/radio/roqiah",
+    "names": {
+      "ar": "الرقية الشرعية",
+      "en": "Sharia ruqyah",
+      "fr": "Radio de la Rouqiya Shar'iya",
+      "de": "Al-Ruqyah Scharia-Radio",
+      "es": "Radio Ruqyah Shariah",
+      "tr": "Şeriat Rukiyesi Radyosu",
+      "id": "Radio Ruqyah Syari'ah"
+    }
+  },
+  {
+    "id": "mp3q-115",
+    "mp3qId": 115,
+    "url": "https://backup.qurango.net/radio/albaqarah",
+    "names": {
+      "ar": "سورة البقرة - لعدد من القراء",
+      "en": "-Surah Al-Baqarah - Many Reciters",
+      "fr": "-Sourate Al-Baqarah- Plusieurs récitateurs",
+      "de": "- Surah Al-Baqarah - Viele Rezitatoren",
+      "es": "Sura Al-Baqarah (La Vaca) - Por varios recitadores",
+      "tr": "-Bakara suresi - bir kaç okuyucu",
+      "id": "-Surat Al-Baqarah - Berbagai Macam Qari"
+    }
+  },
+  {
+    "id": "mp3q-116",
+    "mp3qId": 116,
+    "url": "https://backup.qurango.net/radio/tafseer",
+    "names": {
+      "ar": "تفسير القران الكريم-",
+      "en": "--Quran Tafseer-",
+      "fr": "Résumé de l'interprétation du Noble Coran",
+      "de": "Radio – Interpretation des Heiligen Korans –",
+      "es": "Tafsir (exégesis) del Noble Corán",
+      "tr": "--Quran Tafseer-",
+      "id": "Tafsir Alquran"
+    }
+  },
+  {
+    "id": "mp3q-117",
+    "mp3qId": 117,
+    "url": "https://backup.qurango.net/radio/khalid_aljileel",
+    "names": {
+      "ar": "خالد الجليل",
+      "en": "Khalid Al-Jileel",
+      "fr": "Khaled AlJalille",
+      "de": "Khaled Al-Jalil",
+      "es": "Khalid Al-Jileel",
+      "tr": "Khaled El-Celil",
+      "id": "Khaled Al-Jalil"
+    }
+  },
+  {
+    "id": "mp3q-118",
+    "mp3qId": 118,
+    "url": "https://backup.qurango.net/radio/nasser_almajed",
+    "names": {
+      "ar": "ناصر الماجد",
+      "en": "Nasser Almajed",
+      "fr": "Nasser Almajed",
+      "de": "Nasser Almajed",
+      "es": "Nasser Almajed",
+      "tr": "Nasser El-Macide",
+      "id": "Nasser Almajed"
+    }
+  },
+  {
+    "id": "mp3q-119",
+    "mp3qId": 119,
+    "url": "https://backup.qurango.net/radio/hitham_aljadani",
+    "names": {
+      "ar": "هيثم الجدعاني",
+      "en": "Haitham Aljudaany",
+      "fr": "Haytham Al Jad'ânî",
+      "de": "Haytham Al-Jud'ani",
+      "es": "Haizam Al Yad'ani",
+      "tr": "Haytham El-Cudhani",
+      "id": "Haiṡam Al-Jud'āni"
+    }
+  },
+  {
+    "id": "mp3q-120",
+    "mp3qId": 120,
+    "url": "https://backup.qurango.net/radio/ahmad_shaheen",
+    "names": {
+      "ar": "أحمد خليل شاهين",
+      "en": "Ahmad Shaheen",
+      "fr": "Ahmad Shaheen",
+      "de": "Ahmad Shaheen",
+      "es": "Ahmad Shaheen",
+      "tr": "Ahmed Şahin",
+      "id": "Ahmad Shaheen"
+    }
+  },
+  {
+    "id": "mp3q-121",
+    "mp3qId": 121,
+    "url": "https://backup.qurango.net/radio/abdullah_almousa",
+    "names": {
+      "ar": "عبدالله الموسى",
+      "en": "Abdullah Al-Mousa - Radio",
+      "fr": "Abdullah Al Moussâ - La Radio",
+      "de": "Abdullah Al-Mousa - Radio",
+      "es": "Abdullah Al-Mousa",
+      "tr": "Abdullah El-Musa - Radyo",
+      "id": "Abdullah Al-Mousa - Radio"
+    }
+  },
+  {
+    "id": "mp3q-122",
+    "mp3qId": 122,
+    "url": "https://backup.qurango.net/radio/abdullah_alkhalaf",
+    "names": {
+      "ar": "عبدالله الخلف",
+      "en": "Abdullah Al-Khalaf",
+      "fr": "Abdullah Al-Khalaf",
+      "de": "Abdullah Al-Khalaf",
+      "es": "Abdullah Al-Khalaf",
+      "tr": "Abdullah El-Halef",
+      "id": "Abdullah Al-Khalaf"
+    }
+  },
+  {
+    "id": "mp3q-123",
+    "mp3qId": 123,
+    "url": "https://backup.qurango.net/radio/tarateel",
+    "names": {
+      "ar": "تراتيل قصيرة متميزة",
+      "en": "Amazing short Recitations",
+      "fr": "Sélections de courtes récitations remarquables",
+      "de": "Markante kurze Hymnen",
+      "es": "Recitaciones Cortas Destacadas",
+      "tr": "-Özel Kısa Tilavetler",
+      "id": "-Tilawat Pendek yang Istimewa"
+    }
+  },
+  {
+    "id": "mp3q-139",
+    "mp3qId": 139,
+    "url": "https://backup.qurango.net/radio/majed_alzamel",
+    "names": {
+      "ar": "ماجد الزامل",
+      "en": "Radio Majed Al-Zamil",
+      "fr": "Radio Majed Al-Zamil",
+      "de": "Radio Majed Al-Zamil",
+      "es": "Radio Majed Al-Zamil",
+      "tr": "Radio Majed Al-Zamil",
+      "id": "Majid az zamil"
+    }
+  },
+  {
+    "id": "mp3q-217",
+    "mp3qId": 217,
+    "url": "https://backup.qurango.net/radio/bandar_balilah",
+    "names": {
+      "ar": "بندر بليلة",
+      "en": "Radio Bandar Balilah",
+      "fr": "Radio Bandar Balilah",
+      "de": "Radio Bandar Balilah",
+      "es": "Radio Bandar Balilah",
+      "tr": "Radio Bandar Balilah",
+      "id": "Radio Bandar Balilah"
+    }
+  },
+  {
+    "id": "mp3q-248",
+    "mp3qId": 248,
+    "url": "https://backup.qurango.net/radio/nasser_alosfor",
+    "names": {
+      "ar": "ناصر العصفور",
+      "en": "Radio Nasser Alosfor",
+      "fr": "Radio Nasser Alosfor",
+      "de": "Radio Nasser Alosfor",
+      "es": "Náser Al Usfur",
+      "tr": "Nasır El-Usfur",
+      "id": "Radio Nasser Alosfor"
+    }
+  },
+  {
+    "id": "mp3q-261",
+    "mp3qId": 261,
+    "url": "https://backup.qurango.net/radio/ayyoub2",
+    "names": {
+      "ar": "محمد أيوب - قراءة مميزة",
+      "en": "Radio Muhammad Ayoub - Distinctive reading",
+      "fr": "Radio Muhammad Ayyub - Récitation remarquable",
+      "de": "Muhammad Ayoub Radio – Distinguished Reading –",
+      "es": "Radio Mohammed Ayoub - Recitación Distinguida",
+      "tr": "Muhammed Ayoub - Özel Okuma",
+      "id": "Muhammad Ayoub - Bacaan Istimewa"
+    }
+  },
+  {
+    "id": "mp3q-265",
+    "mp3qId": 265,
+    "url": "https://backup.qurango.net/radio/ahmad_deban",
+    "names": {
+      "ar": "أحمد ديبان",
+      "en": "Ahmad Deban",
+      "fr": "Ahmad Deban",
+      "de": "Ahmad Diban",
+      "es": "Ahmad Diban",
+      "tr": "Ahmed Diban",
+      "id": "Aḥmad Dībān"
+    }
+  },
+  {
+    "id": "mp3q-274",
+    "mp3qId": 274,
+    "url": "https://backup.qurango.net/radio/sneineh",
+    "names": {
+      "ar": "أذاعة محمد أبوسنينة",
+      "en": "Radio Muhammad Abu Sneina",
+      "fr": "Radio Muhammad Abu Sneina",
+      "de": "Radio Muhammad Abu Sneina",
+      "es": "Radio Muhammad Abu Sneina",
+      "tr": "Radio Muhammad Abu Sneina",
+      "id": "Radio Muhammad Abu Sneina"
+    }
+  },
+  {
+    "id": "mp3q-275",
+    "mp3qId": 275,
+    "url": "https://backup.qurango.net/radio/qeniwa",
+    "names": {
+      "ar": "محمد الأمين قنيوة",
+      "en": "Radio Mohammed Al-Amin Qeniwa",
+      "fr": "Radio Mohammed Al-Amin Qeniwa",
+      "de": "Radio Mohammed Al-Amin Qeniwa",
+      "es": "Radio Mohammed Al-Amin Qeniwa",
+      "tr": "Radio Mohammed Al-Amin Qeniwa",
+      "id": "Radio Mohammed Al-Amin Qeniwa"
+    }
+  },
+  {
+    "id": "mp3q-287",
+    "mp3qId": 287,
+    "url": "https://backup.qurango.net/radio/a_alshahhat",
+    "names": {
+      "ar": "عبدالرحمن الشحات",
+      "en": "Radio Abdulrahman Alshahhat",
+      "fr": "Radio Abdulrahman Alshahhat",
+      "de": "Radio Abdulrahman Alshahhat",
+      "es": "Radio Abdulrahman Alshahhat",
+      "tr": "Radio Abdulrahman Alshahhat",
+      "id": "Radio Abdulrahman Alshahhat"
+    }
+  },
+  {
+    "id": "mp3q-307",
+    "mp3qId": 307,
+    "url": "https://backup.qurango.net/radio/a_sheim",
+    "names": {
+      "ar": "عبدالعزيز سحيم",
+      "en": "Abdulaziz Sheim",
+      "fr": "Le lecteur Abd al-Aziz Suhaym",
+      "de": "Abd al-Aziz Suhaym",
+      "es": "El lector Abd al-Aziz Suhaym",
+      "tr": "Okuyucu Abd al-Aziz Suhaym",
+      "id": "Pembaca Abd al-Aziz Suhaym"
+    }
+  },
+  {
+    "id": "mp3q-10902",
+    "mp3qId": 10902,
+    "url": "https://backup.qurango.net/radio/sakeenah",
+    "names": {
+      "ar": "آيات السكينة",
+      "en": "Verses of serenity",
+      "fr": "Versets de sérénité",
+      "de": "Verse der Gelassenheit",
+      "es": "Ayat Al-Sakinah (para traer paz y tranquilidad)",
+      "tr": "Sakinlik Ayetleri Radyosu",
+      "id": "Radio Ayat Ketenangan"
+    }
+  },
+  {
+    "id": "mp3q-10903",
+    "mp3qId": 10903,
+    "url": "https://backup.qurango.net/radio/sahabah",
+    "names": {
+      "ar": "صور من حياة الصحابة والتابعين رضوان الله عليهم",
+      "en": "Stories from the lives of the SAHABAH and TABE'EEN, may ALLAH be pleased with them",
+      "fr": "Radio sur les histoires de la vie des Compagnons et des Successeurs (que Dieu les bénisse tous)",
+      "de": "Übertragung von Bildern aus dem Leben der Gefährten und Anhänger, möge Gott mit ihnen zufrieden sein",
+      "es": "Escenas de las Vidas de los Compañeros y Seguidores, que Allah esté complacido con ellos",
+      "tr": "Sahabeler ve Tabi'in'in hayatından hikayeler, Allah onlardan razı olsun",
+      "id": "Kisah dari kehidupan Sahabat dan Tabi'in, semoga Allah meridhoi mereka"
+    }
+  },
+  {
+    "id": "mp3q-10904",
+    "mp3qId": 10904,
+    "url": "https://backup.qurango.net/radio/mukhtasartafsir",
+    "names": {
+      "ar": "المختصر في تفسير القرآن الكريم",
+      "en": "A summary of the interpretation of the Holy Quran",
+      "fr": "Un résumé de l'interprétation du Saint Coran",
+      "de": "Eine Zusammenfassung der Interpretation des Heiligen Korans",
+      "es": "Explicación Concisa del Corán",
+      "tr": "Kur'an-ı Kerim Tefsirinin Özeti",
+      "id": "Ringkasan Tafsir Al-Qur'an"
+    }
+  },
+  {
+    "id": "mp3q-10906",
+    "mp3qId": 10906,
+    "url": "https://backup.qurango.net/radio/athkar_sabah",
+    "names": {
+      "ar": "أذكار الصباح",
+      "en": "Words of remembrance for morning",
+      "fr": "Invocations du matin",
+      "de": "Morgenerinnerung",
+      "es": "Adhkar de la Mañana",
+      "tr": "Sabah zikirleri",
+      "id": "dzikir pagi"
+    }
+  },
+  {
+    "id": "mp3q-10907",
+    "mp3qId": 10907,
+    "url": "https://backup.qurango.net/radio/athkar_masa",
+    "names": {
+      "ar": "أذكار المساء",
+      "en": "Words of remembrance for evening",
+      "fr": "Invocations du soir",
+      "de": "Abendliche Erinnerungen",
+      "es": "Adhkar de la Noche",
+      "tr": "Akşam zikirleri",
+      "id": "Zikir malam"
+    }
+  },
+  {
+    "id": "mp3q-21114",
+    "mp3qId": 21114,
+    "url": "https://backup.qurango.net/radio/fi_zilal_alsiyra",
+    "names": {
+      "ar": "في ظلال السيرة النبوية - 400 حلقة عن سيرة نبينا محمد صلى الله عليه وسلم",
+      "en": "In the shadows of the Prophet’s PBUH biography",
+      "fr": "À l'ombre de la biographie du Prophète",
+      "de": "Im Schatten der Biografie des Propheten",
+      "es": "Sirah (Biografía del Profeta) - 400 Episodios sobre la Vida de Nuestro Profeta Muhammad (la paz sea con él)",
+      "tr": "Peygamber Muhammed'in Hayatı (Ona Allah'ın selamı olsun)",
+      "id": "Biografi Nabi Muhammad Semoga Allah merahmatinya dan memberinya ketenangan"
+    }
+  },
+  {
+    "id": "mp3q-21115",
+    "mp3qId": 21115,
+    "url": "https://backup.qurango.net/radio/almukhtasar_fi_alsiyra",
+    "names": {
+      "ar": "المختصر في السيرة النبوية",
+      "en": "The Abridged Biography of the Prophet",
+      "fr": "Le résumé de la biographie du Prophète",
+      "de": "Die Kurzbiografie des Propheten",
+      "es": "La biografía abreviada del Profeta",
+      "tr": "Peygamberin Kısa Biyografisi",
+      "id": "Ringkasan Biografi Nabi"
+    }
+  },
+  {
+    "id": "mp3q-21116",
+    "mp3qId": 21116,
+    "url": "https://backup.qurango.net/radio/alaikhtiarat_alfiqhayh_bin_baz",
+    "names": {
+      "ar": "كتاب الاختيارات الفقهية في مسائل العبادات والمعاملات",
+      "en": "The book of jurisprudential choices in matters of worship and transactions",
+      "fr": "Livre des choix juridiques sur les questions de cultes et de transactions d'après",
+      "de": "Das Buch der Rechtsentscheidungen in Fragen des Gottesdienstes und der Transaktionen aus",
+      "es": "Libro de Las Elecciones Jurídicas en Actos de Adoración y Transacciones",
+      "tr": "İbadetler ve muameleler konularında fıkhi tercih kitabı",
+      "id": "Aklat ng mga pagpili ng fiqh sa mga isyu ng pagsamba at kalakalan"
+    }
+  },
+  {
+    "id": "mp3q-21117",
+    "mp3qId": 21117,
+    "url": "https://backup.qurango.net/radio/tabri",
+    "names": {
+      "ar": "تفسير القران الكريم-الخلاصة من تفسير الطبري",
+      "en": "Interpretation of the Holy Qur’an - Conclusion from Tafsir al-Tabari",
+      "fr": "Interprétation du Coran - Le résumé de l'interprétation d'Al-Tabari",
+      "de": "Interpretation des Heiligen Korans – Schlussfolgerung aus Al-Tabaris Interpretation",
+      "es": "Resumen del Tafsir de Al-Tabari",
+      "tr": "Kur'an-ı Kerim Tefsiri - Taberi Tefsirinden Özet",
+      "id": "Tafsir Al-Qur'an - Ringkasan dari Tafsir Tabari"
+    }
+  },
+  {
+    "id": "mp3q-109038",
+    "mp3qId": 109038,
+    "url": "https://backup.qurango.net/radio/saleh_alhabdan",
+    "names": {
+      "ar": "صالح الهبدان",
+      "en": "Saleh Al-Habdan",
+      "fr": "Saleh Al-Habdan",
+      "de": "Saleh Al-Habdan",
+      "es": "Saleh Al-Habdan",
+      "tr": "Saleh Al-Habdan",
+      "id": "Shalih al habdan"
+    }
+  },
+  {
+    "id": "mp3q-109039",
+    "mp3qId": 109039,
+    "url": "https://backup.qurango.net/radio/translation_quran_urdu_basit",
+    "names": {
+      "ar": "ترجمة معاني القرآن باللغة الأوردية - عبدالباسط عبدالصمد",
+      "en": "Quran translation into Urdu - Abdulbasit",
+      "fr": "Traduction des sens du Noble Coran en langue ourdou",
+      "de": "Übersetzung der Bedeutungen des Korans in Urdu",
+      "es": "Traducción del significado del Corán al Urdu",
+      "tr": "Kur'an'ın anlamlarının Urduca tercümesi",
+      "id": "Terjemahan makna Al-Qur'an dalam bahasa Urdu"
+    }
+  },
+  {
+    "id": "mp3q-109040",
+    "mp3qId": 109040,
+    "url": "https://backup.qurango.net/radio/translation_quran_spanish_afs",
+    "names": {
+      "ar": "ترجمة معاني القرآن باللغة الأسبانية",
+      "en": "Quran translation into Spanish",
+      "fr": "Traduction des sens du Noble Coran en langue espagnole",
+      "de": "Die Bedeutung des Korans ins Spanische übersetzen",
+      "es": "Traduciendo los significados del Corán al español",
+      "tr": "Kur'an'ın anlamlarının İspanyolca tercümesi",
+      "id": "Terjemahan makna Al-Qur'an dalam bahasa Spanyol"
+    }
+  },
+  {
+    "id": "mp3q-109041",
+    "mp3qId": 109041,
+    "url": "https://backup.qurango.net/radio/translation_quran_albanian",
+    "names": {
+      "ar": "ترجمة معاني القرآن باللغة الألبانية",
+      "en": "Quran translation into Albanian",
+      "fr": "Traduction des sens du Noble Coran en langue albanaise",
+      "de": "Die Bedeutung des Korans in die albanische Sprache übersetzen",
+      "es": "Traducción del significado del Corán al Albanés",
+      "tr": "Kur'an'ın anlamlarının Arnavutça tercümesi",
+      "id": "Terjemahan makna Al-Qur'an dalam bahasa Albania"
+    }
+  },
+  {
+    "id": "mp3q-109042",
+    "mp3qId": 109042,
+    "url": "https://backup.qurango.net/radio/translation_quran_german",
+    "names": {
+      "ar": "ترجمة معاني القرآن باللغة الألمانية",
+      "en": "Quran translation into German",
+      "fr": "Traduction des sens du Noble Coran en langue allemande",
+      "de": "Die Bedeutungen des Korans ins Deutsche übersetzen",
+      "es": "Traducción del significado del Corán all Alemán",
+      "tr": "Kur'an'ın anlamlarının Almanca tercümesi",
+      "id": "Terjemahan makna Al-Qur'an dalam bahasa Jerman"
+    }
+  },
+  {
+    "id": "mp3q-109043",
+    "mp3qId": 109043,
+    "url": "https://backup.qurango.net/radio/translation_quran_tamazight",
+    "names": {
+      "ar": "ترجمة معاني القرآن باللغة الأمازيغية",
+      "en": "Quran translation into Amazigh",
+      "fr": "Traduction des sens du Noble Coran en langue amazighe",
+      "de": "Die Bedeutung des Korans in die Amazigh-Sprache übersetzen",
+      "es": "Traducción del significado del Corán al Amazighi",
+      "tr": "Kur'an'ın anlamlarının Berberi diline tercümesi",
+      "id": "Terjemahan makna Al-Qur'an dalam bahasa Amazigh"
+    }
+  },
+  {
+    "id": "mp3q-109044",
+    "mp3qId": 109044,
+    "url": "https://backup.qurango.net/radio/translation_quran_urdu_sds_shur",
+    "names": {
+      "ar": "ترجمة معاني القرآن باللغة الأوردية",
+      "en": "Quran in Urdu - Al-Sharim and Al-Sadis",
+      "fr": "Traduction des sens du Noble Coran en langue ourdou",
+      "de": "Übersetzung der Bedeutungen des Korans in Urdu",
+      "es": "Traducción del significado del Corán al Urdu",
+      "tr": "Kur'an'ın anlamlarının Urduca tercümesi",
+      "id": "Terjemahan makna Al-Qur'an dalam bahasa Urdu"
+    }
+  },
+  {
+    "id": "mp3q-109045",
+    "mp3qId": 109045,
+    "url": "https://backup.qurango.net/radio/translation_quran_urdu_minsh",
+    "names": {
+      "ar": "ترجمة معاني القرآن باللغة الأوردية",
+      "en": "Quran in Urdu - Qari Muhammad Manshawi",
+      "fr": "Traduction des sens du Noble Coran en langue ourdou",
+      "de": "Übersetzung der Bedeutungen des Korans in Urdu",
+      "es": "Traducción del significado del Corán al Urdu",
+      "tr": "Kur'an'ın anlamlarının Urduca tercümesi",
+      "id": "Terjemahan makna Al-Qur'an dalam bahasa Urdu"
+    }
+  },
+  {
+    "id": "mp3q-109046",
+    "mp3qId": 109046,
+    "url": "https://backup.qurango.net/radio/translation_quran_english_basit",
+    "names": {
+      "ar": "ترجمة معاني القرآن باللغة الإنجليزية",
+      "en": "Quran translation into English - AbdulBasit Abdul Samad",
+      "fr": "Traduction des sens du Noble Coran en langue anglaise",
+      "de": "Die Bedeutung des Korans ins Englische übersetzen",
+      "es": "Traducción del significado del Corán al Inglés",
+      "tr": "Kur'an'ın anlamlarının İngilizce çevirisi - Kâri Abdulbasit Abdussamed",
+      "id": "Terjemahan makna Al-Qur'an dalam bahasa Inggris - Pembaca Abdulbasit Abdussamed"
+    }
+  },
+  {
+    "id": "mp3q-109047",
+    "mp3qId": 109047,
+    "url": "https://backup.qurango.net/radio/translation_quran_english_bsfr",
+    "names": {
+      "ar": "ترجمة معاني القرآن باللغة الإنجليزية",
+      "en": "Quran translation into English - Abdullah Basfar",
+      "fr": "Traduction des sens du Noble Coran en langue anglaise",
+      "de": "Die Bedeutung des Korans ins Englische übersetzen",
+      "es": "Traducción del significado del Corán al Inglés",
+      "tr": "Kur'an'ın anlamlarının İngilizce çevirisi - Kâri Abdullah Bişofur",
+      "id": "Terjemahan makna Al-Qur'an dalam bahasa Inggris - Pembaca Abdullah Bisof"
+    }
+  },
+  {
+    "id": "mp3q-109048",
+    "mp3qId": 109048,
+    "url": "https://backup.qurango.net/radio/translation_quran_english_walk_basit",
+    "names": {
+      "ar": "ترجمة معاني القرآن باللغة الإنجليزية -ترجمة والك",
+      "en": "Quran translation into English - translated by Walk",
+      "fr": "Traduction des sens du Noble Coran en langue anglaise",
+      "de": "Die Bedeutung des Korans ins Englische übersetzen",
+      "es": "Traducción del significado del Corán al Inglés",
+      "tr": "Kur'an-ı Kerim'in anlamlarının İngilizce çevirisi - Walk tarafından çevrildi",
+      "id": "Terjemahan makna Al-Qur'an dalam bahasa Inggris"
+    }
+  },
+  {
+    "id": "mp3q-109049",
+    "mp3qId": 109049,
+    "url": "https://backup.qurango.net/radio/translation_quran_portuguese",
+    "names": {
+      "ar": "ترجمة معاني القرآن باللغة البرتغالية",
+      "en": "Quran translation into Portuguese",
+      "fr": "Traduction des sens du Noble Coran en langue portugaise",
+      "de": "Die Bedeutung des Korans ins Portugiesische übersetzen",
+      "es": "Traducción del significado del Corán al Portugués",
+      "tr": "Kur'an'ın anlamlarının Portekizce çevirisi",
+      "id": "Terjemahan makna Al-Qur'an dalam bahasa Portugis"
+    }
+  },
+  {
+    "id": "mp3q-109050",
+    "mp3qId": 109050,
+    "url": "https://backup.qurango.net/radio/translation_quran_bosnia",
+    "names": {
+      "ar": "ترجمة معاني القرآن باللغة البوسنية",
+      "en": "Quran translation into Bosnian",
+      "fr": "Traduction des sens du Noble Coran en langue bosniaque",
+      "de": "Die Bedeutung des Korans in die bosnische Sprache übersetzen",
+      "es": "Traducción del significado del Corán al Bosnio",
+      "tr": "Kur'an'ın anlamlarının Boşnakça çevirisi",
+      "id": "Terjemahan makna Al-Qur'an dalam bahasa Bosnia"
+    }
+  },
+  {
+    "id": "mp3q-109051",
+    "mp3qId": 109051,
+    "url": "https://backup.qurango.net/radio/translation_quran_turkish",
+    "names": {
+      "ar": "ترجمة معاني القرآن باللغة التركية",
+      "en": "Quran translation into Turkish",
+      "fr": "Traduction des sens du Noble Coran en langue turque",
+      "de": "Die Bedeutung des Korans ins Türkische übersetzen",
+      "es": "Traducción del significado del Corán al Turco",
+      "tr": "Kur'an'ın anlamlarının Türkçe çevirisi",
+      "id": "Terjemahan makna Al-Qur'an dalam bahasa Turki"
+    }
+  },
+  {
+    "id": "mp3q-109052",
+    "mp3qId": 109052,
+    "url": "https://backup.qurango.net/radio/translation_quran_Russia",
+    "names": {
+      "ar": "ترجمة معاني القرآن باللغة الروسية",
+      "en": "Quran translation into Russian",
+      "fr": "Traduction des sens du Noble Coran en langue russe",
+      "de": "Die Bedeutung des Korans ins Russische übersetzen",
+      "es": "Traducción del significado del Corán al Ruso",
+      "tr": "Kur'an'ın anlamlarının Rusça çevirisi",
+      "id": "Terjemahan makna Al-Qur'an dalam bahasa Rusia"
+    }
+  },
+  {
+    "id": "mp3q-109053",
+    "mp3qId": 109053,
+    "url": "https://backup.qurango.net/radio/translation_quran_chinese",
+    "names": {
+      "ar": "ترجمة معاني القرآن باللغة الصينية",
+      "en": "Quran translation into Chinese",
+      "fr": "Traduction des sens du Noble Coran en langue chinoise",
+      "de": "Die Bedeutung des Korans ins Chinesische übersetzen",
+      "es": "Traducción del significado del Corán al Chino",
+      "tr": "Kur'an'ın anlamlarının Çince çevirisi",
+      "id": "Terjemahan makna Al-Qur'an dalam bahasa Mandarin"
+    }
+  },
+  {
+    "id": "mp3q-109055",
+    "mp3qId": 109055,
+    "url": "https://backup.qurango.net/radio/translation_quran_french",
+    "names": {
+      "ar": "ترجمة معاني القرآن باللغة الفرنسية",
+      "en": "Quran translation into French",
+      "fr": "Traduire les significations du Coran en français",
+      "de": "Die Bedeutung des Korans ins Französische übersetzen",
+      "es": "Traducción del significado del Corán al Francés",
+      "tr": "Kur'an'ın anlamlarının Fransızca çevirisi",
+      "id": "Terjemahan makna Al-Qur'an dalam bahasa Prancis"
+    }
+  },
+  {
+    "id": "mp3q-109056",
+    "mp3qId": 109056,
+    "url": "https://backup.qurango.net/radio/translation_quran_kurdish",
+    "names": {
+      "ar": "ترجمة معاني القرآن باللغة الكردية",
+      "en": "Quran translation into Kurdish",
+      "fr": "Traduction des sens du Noble Coran en langue kurde",
+      "de": "Die Bedeutung des Korans in die kurdische Sprache übersetzen",
+      "es": "Traducción del significado del Corán al Kurdo",
+      "tr": "Kur'an'ın anlamlarının Kürtçe çevirisi",
+      "id": "Terjemahan makna Al-Qur'an dalam bahasa Kurdi"
+    }
+  },
+  {
+    "id": "mp3q-109057",
+    "mp3qId": 109057,
+    "url": "https://backup.qurango.net/radio/translation_quran_Korean",
+    "names": {
+      "ar": "ترجمة معاني القرآن باللغة الكورية",
+      "en": "Quran translation into Korean",
+      "fr": "Traduction des sens du Noble Coran en langue coréenne",
+      "de": "Die Bedeutung des Korans ins Koreanische übersetzen",
+      "es": "Traducción del significado del Corán al Coreano",
+      "tr": "Kur'an'ın anlamlarının Korece çevirisi",
+      "id": "Terjemahan makna Al-Qur'an dalam bahasa Korea"
+    }
+  },
+  {
+    "id": "mp3q-109058",
+    "mp3qId": 109058,
+    "url": "https://backup.qurango.net/radio/translation_quran_hungarian",
+    "names": {
+      "ar": "ترجمة معاني القرآن باللغة المجرية",
+      "en": "Quran translation into Hungarian",
+      "fr": "Traduction des sens du Noble Coran en langue hongroise",
+      "de": "Die Bedeutung des Korans in die ungarische Sprache übersetzen",
+      "es": "Traducción del significado del Corán al Húngaro",
+      "tr": "Kur'an'ın anlamlarının Macarca çevirisi",
+      "id": "Terjemahan makna Al-Qur'an dalam bahasa Hongaria"
+    }
+  },
+  {
+    "id": "mp3q-109059",
+    "mp3qId": 109059,
+    "url": "https://backup.qurango.net/radio/translation_quran_greek",
+    "names": {
+      "ar": "ترجمة معاني القرآن باللغة اليونانية",
+      "en": "Quran translation into Greek",
+      "fr": "Traduction des sens du Noble Coran en langue grecque",
+      "de": "Die Bedeutungen des Korans ins Griechische übersetzen",
+      "es": "Traducción del significado del Corán al Griego",
+      "tr": "Kur'an'ın anlamlarının Yunanca çevirisi",
+      "id": "Terjemahan makna Al-Qur'an dalam bahasa Yunani"
+    }
+  },
+  {
+    "id": "mp3q-109060",
+    "mp3qId": 109060,
+    "url": "https://backup.qurango.net/radio/Surah_Al-Mulk",
+    "names": {
+      "ar": "سورة الملك",
+      "en": "Al-Mulk Surah",
+      "fr": "La royauté",
+      "de": "Al-Mulk - Die Herrschaft",
+      "es": "El Reino",
+      "tr": "Mülk Suresi",
+      "id": "Surah Al-Mulk (Kerajaan)"
+    }
+  },
+  {
+    "id": "mp3q-109061",
+    "mp3qId": 109061,
+    "url": "https://backup.qurango.net/radio/ramadan",
+    "names": {
+      "ar": "فضل شهر رمضان",
+      "en": "The virtue of the month of Ramadan",
+      "fr": "Les mérites du mois de Ramadan",
+      "de": "Die Tugend des Monats Ramadan",
+      "es": "Las virtudes de Ramadán",
+      "tr": "Ramazan ayının fazileti",
+      "id": "Keutamaan bulan Ramadhan"
+    }
+  },
+  {
+    "id": "mp3q-109062",
+    "mp3qId": 109062,
+    "url": "https://backup.qurango.net/radio/Translation_Quran_Hausa",
+    "names": {
+      "ar": "ترجمة معاني القرآن باللغة الهوسا",
+      "en": "Translation of the meanings of the Quran in Hausa",
+      "fr": "Traduction des significations du Coran en haoussa",
+      "de": "Übersetzung der Bedeutungen des Korans in Hausa",
+      "es": "Traducción de los significados del Corán en hausa",
+      "tr": "Kur'an'ın anlamlarının Hausa diline tercümesi",
+      "id": "Terjemahan makna Al-Qur'an dalam bahasa Hausa"
+    }
+  },
+  {
+    "id": "mp3q-109066",
+    "mp3qId": 109066,
+    "url": "https://backup.qurango.net/radio/saheh-muslim",
+    "names": {
+      "ar": "صحيح مسلم",
+      "en": "Sahih Muslim",
+      "fr": "Sahih Muslim",
+      "de": "Sahih Muslim",
+      "es": "Sahih Muslim",
+      "tr": "Sahih Muslim",
+      "id": "Sahih Muslim"
+    }
+  },
+  {
+    "id": "mp3q-109067",
+    "mp3qId": 109067,
+    "url": "https://backup.qurango.net/radio/saheh-bokharee",
+    "names": {
+      "ar": "صحيح البخاري",
+      "en": "Sahih al-Bukhari",
+      "fr": "Sahih al-Bukhari",
+      "de": "Sahih al-Bukhari",
+      "es": "Sahih al-Bukhari",
+      "tr": "Sahih al-Bukhari",
+      "id": "Sahih al-Bukhari"
+    }
+  },
+  {
+    "id": "mp3q-109069",
+    "mp3qId": 109069,
+    "url": "https://backup.qurango.net/radio/alanbiya",
+    "names": {
+      "ar": "قصص الأنبياء",
+      "en": "Stories of the Prophets",
+      "fr": "Histoires des Prophètes",
+      "de": "Geschichten der Propheten",
+      "es": "Historias de los Profetas",
+      "tr": "Peygamberlerin Kıssaları",
+      "id": "Kisah Para Nabi"
+    }
+  },
+  {
+    "id": "mp3q-109073",
+    "mp3qId": 109073,
+    "url": "https://backup.qurango.net/radio/riyad",
+    "names": {
+      "ar": "رياض الصالحين",
+      "en": "رياض الصالحين",
+      "fr": "رياض الصالحين",
+      "de": "رياض الصالحين",
+      "es": "رياض الصالحين",
+      "tr": "رياض الصالحين",
+      "id": "رياض الصالحين"
+    }
+  },
+  {
+    "id": "mp3q-109074",
+    "mp3qId": 109074,
+    "url": "https://backup.qurango.net/radio/buajan",
+    "names": {
+      "ar": "عبدالله البعيجان",
+      "en": "Abdullah Albuajan",
+      "fr": "Abdullah Albuajan",
+      "de": "Abdullah Albuajan",
+      "es": "Abdullah Albuajan",
+      "tr": "Abdullah Albuajan",
+      "id": "Abdullah al bu'aijan"
+    }
+  },
+  {
+    "id": "mp3q-109075",
+    "mp3qId": 109075,
+    "url": "https://backup.qurango.net/radio/a_binhameed",
+    "names": {
+      "ar": "أحمد طالب بن حميد",
+      "en": "Ahmad Talib bin Humaid",
+      "fr": "Ahmad Talib bin Humaid",
+      "de": "Ahmad Talib bin Humaid",
+      "es": "Ahmad Talib bin Humaid",
+      "tr": "Ahmad Talib bin Humaid",
+      "id": "Ahmad Talib bin Humaid"
+    }
+  },
+  {
+    "id": "mp3q-109076",
+    "mp3qId": 109076,
+    "url": "https://backup.qurango.net/radio/gareeb-quran",
+    "names": {
+      "ar": "تفسير غريب القرآن",
+      "en": "تفسير غريب القرآن",
+      "fr": "تفسير غريب القرآن",
+      "de": "تفسير غريب القرآن",
+      "es": "تفسير غريب القرآن",
+      "tr": "تفسير غريب القرآن",
+      "id": "تفسير غريب القرآن"
+    }
+  },
+  {
+    "id": "mp3q-109077",
+    "mp3qId": 109077,
+    "url": "https://backup.qurango.net/radio/bader",
+    "names": {
+      "ar": "بدر التركي",
+      "en": "Bader Alturki",
+      "fr": "Badr At Turkî",
+      "de": "Bader Alturki",
+      "es": "Báder At Turquí",
+      "tr": "Bedir Et-Türki",
+      "id": "Bader Alturki"
+    }
+  },
+  {
+    "id": "mp3q-109078",
+    "mp3qId": 109078,
+    "url": "https://backup.qurango.net/radio/hazza",
+    "names": {
+      "ar": "هزاع البلوشي",
+      "en": "Hazza Al-Balushi",
+      "fr": "Hazza Al-Balushi",
+      "de": "Hazza Al-Balushi",
+      "es": "Hazza Al-Balushi",
+      "tr": "Hazza Al-Balushi",
+      "id": "Hazza Al-Balushi"
+    }
+  },
+  {
+    "id": "mp3q-109082",
+    "mp3qId": 109082,
+    "url": "https://stream.radiojar.com/0tpy1h0kxtzuv",
+    "names": {
+      "ar": "إذاعة القرآن الكريم - السعودية",
+      "en": "Holy Quran from Saudia Arabia",
+      "fr": "Holy Quran from Saudia Arabia",
+      "de": "Holy Quran from Saudia Arabia",
+      "es": "Holy Quran from Saudia Arabia",
+      "tr": "Holy Quran from Saudia Arabia",
+      "id": "Holy Quran from Saudia Arabia"
+    }
+  },
+  {
+    "id": "mp3q-109083",
+    "mp3qId": 109083,
+    "url": "https://backup.qurango.net/radio/shmaeel",
+    "names": {
+      "ar": "الشمائل المحمدية",
+      "en": "الشمائل المحمدية",
+      "fr": "الشمائل المحمدية",
+      "de": "الشمائل المحمدية",
+      "es": "الشمائل المحمدية",
+      "tr": "الشمائل المحمدية",
+      "id": "الشمائل المحمدية"
+    }
+  },
+  {
+    "id": "mp3q-109084",
+    "mp3qId": 109084,
+    "url": "https://backup.qurango.net/radio/nourin_siddig",
+    "names": {
+      "ar": "نورين محمد صديق",
+      "en": "Noreen Mohammed Siddiq",
+      "fr": "Noreen Mohammed Siddiq",
+      "de": "Noreen Mohammed Siddiq",
+      "es": "Noreen Mohammed Siddiq",
+      "tr": "Nureen Muhammed Sıddık",
+      "id": "Noreen Mohammed Siddiq"
+    }
+  }
+]

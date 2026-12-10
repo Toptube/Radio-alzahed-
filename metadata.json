@@ -1,0 +1,6 @@
+{
+  "name": "راديو الزاهد | Al-Zahed Radio",
+  "description": "منصة إذاعية إسلامية سُنية مجانية تضم أكثر من ٢٠٠ إذاعة للقرآن الكريم والأحاديث النبوية والتفسير والابتهالات المصرية والسعودية المعتمدة بتسع لغات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
